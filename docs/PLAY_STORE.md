@@ -18,7 +18,7 @@ Paquete `com.sanabria.traccarwearosclient` · solo Wear OS · ficha en [`fastlan
 
 ## Antes de publicar (lo que Play pedirá)
 
-- **Política de privacidad (URL)**: obligatoria. El README ya describe la privacidad; publica ese texto en una URL.
+- **Política de privacidad (URL)**: https://eduzyrtin.github.io/privacy/traccarwearclient (repo público `Eduzyrtin/privacy`; se pone esta URL en Play Console).
 - **Seguridad de los datos**: recoge **ubicación precisa y aproximada** (se envía al servidor que indica el usuario) e
   **ID de dispositivo** (el identificador que genera la app). Como se permite `http://`, no marques «datos cifrados en
   tránsito». No se comparte con terceros ni hay analíticas.

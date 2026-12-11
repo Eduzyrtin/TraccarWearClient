@@ -147,6 +147,8 @@ Trade-off: Android only lets a background app start the GPS foreground service i
 - The server URL and device identifier are stored on the watch. Nothing else is kept.
 - Before asking for background location, the app shows a notice explaining that the position is sent even when the app is closed or the screen is off.
 
+- The full **[privacy policy](https://eduzyrtin.github.io/privacy/traccarwearclient)** of this app, part of the Sanabria Apps policy.
+
 ## FAQ
 
 <details>
