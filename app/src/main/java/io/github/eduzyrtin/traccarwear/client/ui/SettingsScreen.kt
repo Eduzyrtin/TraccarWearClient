@@ -5,6 +5,7 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.getValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.unit.dp
 import androidx.lifecycle.compose.collectAsStateWithLifecycle
@@ -29,6 +30,7 @@ private val DISTANCES = listOf(0, 25, 50, 75, 100, 250, 500)
 
 @Composable
 fun SettingsScreen(viewModel: ClientViewModel, onEditServer: () -> Unit, onEditDeviceId: () -> Unit) {
+    val context = LocalContext.current
     val settings by viewModel.settings.collectAsStateWithLifecycle()
     val listState = rememberTransformingLazyColumnState()
     val spec = rememberTransformationSpec()
@@ -94,10 +96,18 @@ fun SettingsScreen(viewModel: ClientViewModel, onEditServer: () -> Unit, onEditD
                         if (settings.distanceMeters > 0) " · " + stringResource(R.string.interval_unused) else "",
                     scope = this,
                     spec = spec,
-                    modifier = Modifier.minimumVerticalContentPadding(bottom = 56.dp, top = 0.dp),
                 ) {
                     viewModel.updateSettings { it.copy(intervalSeconds = INTERVALS.next(it.intervalSeconds)) }
                 }
+            }
+            item {
+                SettingButton(
+                    label = stringResource(R.string.privacy_policy),
+                    value = PRIVACY_POLICY_URL.removePrefix("https://"),
+                    scope = this,
+                    spec = spec,
+                    modifier = Modifier.minimumVerticalContentPadding(bottom = 56.dp, top = 0.dp),
+                ) { openPrivacyPolicy(context) }
             }
         }
     }

@@ -43,4 +43,6 @@
     <string name="meters" translatable="false">%1$d m</string>
     <string name="seconds" translatable="false">%1$d s</string>
     <string name="minutes" translatable="false">%1$d min</string>
+    <string name="privacy_policy">Privacy policy</string>
+    <string name="opened_on_phone">Opened on your phone</string>
 </resources>

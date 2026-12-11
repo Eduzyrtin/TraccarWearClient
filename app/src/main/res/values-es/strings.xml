@@ -38,4 +38,6 @@
     <string name="interval">Intervalo</string>
     <string name="interval_unused">sin uso</string>
     <string name="off">No</string>
+    <string name="privacy_policy">Política de privacidad</string>
+    <string name="opened_on_phone">Abierto en el teléfono</string>
 </resources>

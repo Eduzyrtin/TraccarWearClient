@@ -38,4 +38,6 @@
     <string name="interval">Tartea</string>
     <string name="interval_unused">erabiltzen ez da</string>
     <string name="off">Desaktibatuta</string>
+    <string name="privacy_policy">Pribatutasun-politika</string>
+    <string name="opened_on_phone">Telefonoan ireki da</string>
 </resources>

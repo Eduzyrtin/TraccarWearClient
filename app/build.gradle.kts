@@ -21,8 +21,8 @@ android {
         // Wear OS 3 o superior
         minSdk = 30
         targetSdk = 36
-        versionCode = 3
-        versionName = "0.1.2"
+        versionCode = 4
+        versionName = "0.1.3"
     }
 
     buildTypes {
@@ -52,6 +52,7 @@ android {
 
 dependencies {
     implementation(libs.traccar.client.sdk)
+    implementation(libs.androidx.wear.remote.interactions)
 
     implementation(libs.androidx.core.ktx)
     implementation(libs.androidx.activity.compose)
