@@ -144,7 +144,9 @@ Trade-off: Android only lets a background app start the GPS foreground service i
 
 - The app sends your position **only to the Traccar server you enter**. No analytics, no ads, no accounts.
 - The position itself comes from the watch's fused location provider (Google Play services), exactly as in the official app.
-- The server URL and device identifier are stored on the watch. Nothing else is kept.
+- The server URL, the device identifier and your settings are stored on the watch, along with any positions still waiting to be sent.
+- **Physical activity** (still or moving) is used only on the watch, to switch the GPS off while you are not moving. **Bluetooth** is used only to know whether your phone is near. Neither is sent to the server.
+- Android can include the app's data in its own **automatic backup to your Google account**. That is a system feature you control in Android's settings, not something the app does.
 - Before asking for background location, the app shows a notice explaining that the position is sent even when the app is closed or the screen is off.
 
 - The full **[privacy policy](https://eduzyrtin.github.io/privacy/traccarwearclient)** of this app, part of the Sanabria Apps policy.
